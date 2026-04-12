@@ -18,6 +18,11 @@ Weather Hub is a Progressive Web App (PWA) that provides real-time weather infor
 - **PWA Ready**: Fully configured for offline use and "Add to Home Screen" on mobile devices.
 - **Monetized**: Integrated with Google AdSense for revenue generation.
 
+## 🚀 Live
+
+**[weatherhubind.netlify.app](https://weatherhubind.netlify.app)**
+
+
 ## 🚀 Tech Stack
 
 - **Frontend**: Vanilla JavaScript, HTML5, CSS3 (Modern Flexbox/Grid).

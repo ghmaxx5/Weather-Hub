@@ -1,52 +1,37 @@
-# Weather Hub - Mesmerizing Indian Cities Weather App
+# Weather Hub
 
-Weather Hub is a Progressive Web App (PWA) that provides real-time weather information for Indian cities with beautiful animations and immersive sound effects.
+A weather app you can see, hear and plan around. Live at [weatherhubind.netlify.app](https://weatherhubind.netlify.app).
 
-## ✨ Features
+## What makes it different
 
-- **Mesmerizing UI**: Modern glass morphism design with backdrop blur effects and smooth animations.
-- **Dynamic Weather Backgrounds**: Beautiful gradients that change based on the weather condition.
-- **Realistic Animations**: 
-  - ☀️ **Sunny**: Rotating sun with golden rays.
-  - ☁️ **Cloudy**: Layered 3D moving clouds.
-  - 🌧️ **Rain**: Realistic falling raindrops with natural shimmer.
-  - ⛈️ **Storm**: Cinematic lightning flashes with flickering effects and thunder.
-  - ❄️ **Snow**: Gentle particle snowfall.
-  - 🌫️ **Fog**: Atmospheric mist effects.
-- **Immersive Audio**: High-quality rain, wind, and thunder sound effects.
-- **Indian City Focus**: Optimized search and autocomplete for cities across India.
-- **PWA Ready**: Fully configured for offline use and "Add to Home Screen" on mobile devices.
-- **Monetized**: Integrated with Google AdSense for revenue generation.
+- **Drag through the day.** One strip moves the sky, the light, the rain and the sound through the next 24 hours, or any day this week.
+- **Hear it from where you are.** Real recordings of rain in the open, by a window, in a tent, in a car, under an umbrella or under trees, mixed live from the forecast. Includes a sleep timer.
+- **A sky computed from the numbers.** Cloud cover, rain rate, wind, sun height and moon phase all come from the forecast. Rain runs down the glass and bends the numerals, and you can wipe the mist off with a finger.
+- **Good time to...** The best hours to dry clothes, ride a two-wheeler, run, sit with chai or look at the stars.
+- **Happening somewhere right now.** Step into a real thunderstorm, snowfall or clear night elsewhere.
+- **Air quality on India's own scale.**
 
-## 🚀 Live
+## Code
 
-**[weatherhubind.netlify.app](https://weatherhubind.netlify.app)**
+Plain HTML, CSS and JavaScript modules with no build step, all in `client/public`.
 
+| File | Job |
+| --- | --- |
+| `js/sky.js` | WebGL2 renderer: clouds, sun, stars, rain, snow, lightning, drops on glass |
+| `js/sound.js` | Loads, loops and mixes the recordings |
+| `js/data.js` | Forecast, search, sun and moon position, advice |
+| `js/app.js` | Interface |
 
-## 🚀 Tech Stack
+Run it locally:
 
-- **Frontend**: Vanilla JavaScript, HTML5, CSS3 (Modern Flexbox/Grid).
-- **Styling**: Custom Glass Morphism UI, Google Fonts (Inter & Poppins).
-- **APIs**: 
-  - [Open-Meteo](https://open-meteo.com/) for weather data.
-  - [Nominatim OpenStreetMap](https://nominatim.org/) for city geocoding.
-- **Monetization**: Google AdSense.
+```bash
+python3 -m http.server 8000 -d client/public
+```
 
-## 🛠️ Setup
+Open `http://localhost:8000/?demo` to use sample weather without calling the forecast service.
 
-1. Clone the repository.
-2. Open `index.html` in any modern web browser.
-3. For PWA features, serve the files through a local or live web server (Netlify, Vercel, or Replit).
+`netlify.toml` publishes `client/public`. The React files in `client/src` are an unused starter template.
 
-## 💰 Monetization Setup
+## Before you earn from it
 
-To activate your ads:
-1. Replace `ca-pub-1401210538981315` in `index.html` with your Google AdSense Publisher ID.
-2. Update the ad slot IDs (`data-ad-slot`) with your created ad units.
-
-## 📱 Mobile Experience
-
-The app is fully responsive and optimized for a native-like experience when saved as a PWA. It hides the address bar and provides a clean, fullscreen interface.
-
----
-Built with ❤️ for a mesmerizing weather experience.
+Open-Meteo's free service is for non-commercial use, and ads count as commercial. Check their [pricing](https://open-meteo.com/en/pricing) before turning ads on. Sound and font licences are in `client/public/credits.html`.

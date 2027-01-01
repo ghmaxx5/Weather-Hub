@@ -1,35 +1,17 @@
 {
-  "name": "Weather Hub - Indian Cities Weather App",
+  "name": "Weather Hub",
   "short_name": "Weather Hub",
-  "description": "Get real-time weather information for Indian cities with beautiful animations and sound effects",
+  "description": "Drag through the next 24 hours and watch and hear the weather change.",
+  "id": "/index.html",
   "start_url": "/index.html",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#4facfe",
-  "theme_color": "#4facfe",
+  "background_color": "#0b1730",
+  "theme_color": "#0b1730",
+  "categories": ["weather", "lifestyle"],
   "icons": [
-    {
-      "src": "/icons/icon-192x192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/icons/icon-512x512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/icons/icon-192x192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "maskable"
-    },
-    {
-      "src": "/icons/icon-512x512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
+    { "src": "/icons/icon-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }

@@ -34,4 +34,4 @@ Open `http://localhost:8000/?demo` to use sample weather without calling the for
 
 ## Before you earn from it
 
-Open-Meteo's free service is for non-commercial use, and ads count as commercial. Check their [pricing](https://open-meteo.com/en/pricing) before turning ads on. Sound and font licences are in `client/public/credits.html`.
+Open-Meteo's free service is for non-commercial use, and ads count as commercial, so the app carries none. Get a [paid plan](https://open-meteo.com/en/pricing) before adding any. Sound and font licences are in `client/public/credits.html`.
